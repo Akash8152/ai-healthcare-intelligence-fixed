@@ -1,0 +1,6 @@
+{
+  "name": "AI Healthcare Intelligence",
+  "description": "AI-Based Weather Forecasting, Disease Prediction and Healthcare Resource Management System — B.Tech Final-Year Prototype using Python, Streamlit, Scikit-learn Random Forest, Plotly, Matplotlib, and SQLite.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

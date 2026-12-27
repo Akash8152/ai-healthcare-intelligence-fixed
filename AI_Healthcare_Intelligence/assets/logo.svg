@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none" role="img" aria-label="AI Healthcare Intelligence Logo">
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#0F172A"/>
+  <rect x="2" y="2" width="60" height="60" rx="14" stroke="#0EA5E9" stroke-width="1.5" stroke-opacity="0.35"/>
+  <!-- Healthcare Cross -->
+  <path d="M27 16H37V27H48V37H37V48H27V37H16V27H27V16Z" fill="#0D9488" fill-opacity="0.22" stroke="#2DD4BF" stroke-width="2" stroke-linejoin="round"/>
+  <!-- AI Data Network Overlay -->
+  <line x1="20" y1="20" x2="32" y2="32" stroke="#38BDF8" stroke-width="1.75" stroke-linecap="round"/>
+  <line x1="44" y1="20" x2="32" y2="32" stroke="#38BDF8" stroke-width="1.75" stroke-linecap="round"/>
+  <line x1="20" y1="44" x2="32" y2="32" stroke="#38BDF8" stroke-width="1.75" stroke-linecap="round"/>
+  <line x1="44" y1="44" x2="32" y2="32" stroke="#38BDF8" stroke-width="1.75" stroke-linecap="round"/>
+  <circle cx="32" cy="32" r="4.5" fill="#38BDF8"/>
+  <circle cx="20" cy="20" r="2.75" fill="#F0F9FF"/>
+  <circle cx="44" cy="20" r="2.75" fill="#F0F9FF"/>
+  <circle cx="20" cy="44" r="2.75" fill="#F0F9FF"/>
+  <circle cx="44" cy="44" r="2.75" fill="#F0F9FF"/>
+</svg>
